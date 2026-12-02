@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0d0e"/>
+      <stop offset="0.6" stop-color="#121516"/>
+      <stop offset="1" stop-color="#181c1e"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121516"/>
+      <stop offset="1" stop-color="#181c1e"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="26" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="500" fill="url(#bg)"/>
+  <rect width="1600" height="500" fill="url(#grid)"/>
+  <circle cx="1480" cy="30" r="280" fill="#4ecf95" opacity="0.07"/>
+  <circle cx="900" cy="520" r="220" fill="#ffffff" opacity="0.03"/>
+
+  <!-- logo -->
+  <rect x="80" y="62" width="68" height="68" rx="17" fill="#f2f4f5"/>
+  <path d="M104 82h16a16 16 0 0 1 0 32h-6v10h-10z" fill="#111516"/>
+  <path d="M114 92h6a6 6 0 0 1 0 12h-6z" fill="#4ecf95"/>
+
+  <text x="166" y="118" font-family="Noto Sans, sans-serif" font-size="60" font-weight="700" fill="#eef1f2" letter-spacing="-2">dropy</text>
+  <text x="80" y="178" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#a2acb2" letter-spacing="4">STATIC HTML HOSTING</text>
+
+  <text font-family="Noto Sans, sans-serif" font-size="43" font-weight="700" fill="#f2f4f5" letter-spacing="-1">
+    <tspan x="80" y="248">Publish HTML at a path.</tspan>
+    <tspan x="80" y="302">Protect it. Version it. Forget it.</tspan>
+  </text>
+  <text x="80" y="344" font-family="Noto Sans, sans-serif" font-size="19" fill="#a2acb2">One Go binary. One SQLite file. No Node, no database server, no build step.</text>
+
+  <g font-family="Noto Sans, sans-serif" font-size="14" font-weight="700">
+    <rect x="80" y="386" width="78" height="38" rx="19" fill="#181c1e" stroke="#363d40"/>
+    <text x="119" y="411" text-anchor="middle" fill="#eef1f2">Go</text>
+    <rect x="170" y="386" width="96" height="38" rx="19" fill="#181c1e" stroke="#363d40"/>
+    <text x="218" y="411" text-anchor="middle" fill="#eef1f2">SQLite</text>
+    <rect x="278" y="386" width="120" height="38" rx="19" fill="#181c1e" stroke="#363d40"/>
+    <text x="338" y="411" text-anchor="middle" fill="#eef1f2">Pocket-ID</text>
+    <rect x="410" y="386" width="120" height="38" rx="19" fill="#f2f4f5"/>
+    <text x="470" y="411" text-anchor="middle" fill="#111516">API &amp; CLI</text>
+  </g>
+
+  <!-- admin panel -->
+  <g filter="url(#soft)">
+    <rect x="910" y="64" width="620" height="372" rx="24" fill="url(#panel)" stroke="#262b2d"/>
+  </g>
+  <rect x="910" y="64" width="620" height="48" rx="24" fill="#181c1e"/>
+  <rect x="910" y="90" width="620" height="22" fill="#181c1e"/>
+  <circle cx="938" cy="88" r="5" fill="#363d40"/>
+  <circle cx="956" cy="88" r="5" fill="#363d40"/>
+  <circle cx="974" cy="88" r="5" fill="#363d40"/>
+  <text x="1120" y="94" font-family="Noto Sans, sans-serif" font-size="14" fill="#a2acb2">admin.example.com</text>
+
+  <text x="942" y="152" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#f2f4f5">Pages</text>
+  <text x="942" y="174" font-family="Noto Sans, sans-serif" font-size="12" fill="#5c666c">Deploy, protect and roll back static pages.</text>
+
+  <rect x="942" y="192" width="556" height="92" rx="12" fill="#0e1011" stroke="#2b3133"/>
+  <text x="960" y="216" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#a2acb2">PATH</text>
+  <text x="1044" y="216" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#a2acb2">TITLE</text>
+  <text x="1300" y="216" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#a2acb2">ACCESS</text>
+  <text x="1440" y="216" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#a2acb2">STATUS</text>
+
+  <text x="960" y="250" font-family="Noto Sans Mono, monospace" font-size="13" fill="#eef1f2">/demo</text>
+  <text x="1044" y="250" font-family="Noto Sans, sans-serif" font-size="13" fill="#eef1f2">Demo</text>
+  <text x="1300" y="250" font-family="Noto Sans, sans-serif" font-size="13" fill="#a2acb2">Public</text>
+  <circle cx="1448" cy="245" r="4" fill="#4ecf95"/>
+  <text x="1458" y="250" font-family="Noto Sans, sans-serif" font-size="13" font-weight="700" fill="#4ecf95">Live</text>
+
+  <line x1="942" y1="262" x2="1498" y2="262" stroke="#212628"/>
+  <text x="960" y="274" font-family="Noto Sans Mono, monospace" font-size="13" fill="#eef1f2">/reports/2026/q1</text>
+  <text x="1300" y="274" font-family="Noto Sans, sans-serif" font-size="13" fill="#a2acb2">PIN</text>
+  <circle cx="1448" cy="269" r="4" fill="#4ecf95"/>
+  <text x="1458" y="274" font-family="Noto Sans, sans-serif" font-size="13" font-weight="700" fill="#4ecf95">Live</text>
+
+  <rect x="942" y="300" width="556" height="76" rx="12" fill="#181c1e" stroke="#262b2d"/>
+  <text x="962" y="326" font-family="Noto Sans, sans-serif" font-size="13" font-weight="700" fill="#eef1f2">Deploy new version</text>
+  <rect x="962" y="338" width="240" height="22" rx="6" fill="#0e1011" stroke="#2b3133"/>
+  <text x="972" y="353" font-family="Noto Sans Mono, monospace" font-size="11" fill="#5c666c">index.html  ·  12.4 KB</text>
+  <rect x="1378" y="336" width="100" height="30" rx="15" fill="#f2f4f5"/>
+  <text x="1428" y="356" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#111516">Deploy</text>
+
+  <rect x="942" y="392" width="556" height="24" rx="12" fill="#121516" stroke="#262b2d"/>
+  <circle cx="958" cy="404" r="5" fill="#4ecf95"/>
+  <text x="970" y="408" font-family="Noto Sans, sans-serif" font-size="11" fill="#a2acb2">SQLite connected · 14 versions stored · 2 share links active</text>
+</svg>
